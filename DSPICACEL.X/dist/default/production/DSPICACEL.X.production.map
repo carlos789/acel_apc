@@ -120,8 +120,8 @@ section                    address   length (PC units)   length (bytes) (dec)
 section                    address      alignment gaps    total length  (dec)
 -------                    -------      --------------    -------------------
 .nbss                       0x1000                   0           0x770  (1904)
-_0000000003F2A32069442ca9    0x1770                   0           0x200  (512)
-_0000000003F2A3C069442ca9    0x1970                   0           0x200  (512)
+_0000000003F6032069442d19    0x1770                   0           0x200  (512)
+_0000000003F603C069442d19    0x1970                   0           0x200  (512)
 .nbss                       0x1b70                   0            0x88  (136)
 .ndata                      0x1bf8                   0             0xa  (10)
 .nbss                       0x1c02                   0             0x8  (8)
@@ -2787,15 +2787,15 @@ __c30_signature
                     0x176d                  _Sector
                     0x176e                  _Bloque1
 
-_0000000003F2A32069442ca9
+_0000000003F6032069442d19
                     0x1770        0x200
- _0000000003F2A32069442ca9
+ _0000000003F6032069442d19
                     0x1770        0x200 build/default/production/_ext/1472/fileio.o
                     0x1770                  _gDataBuffer
 
-_0000000003F2A3C069442ca9
+_0000000003F603C069442d19
                     0x1970        0x200
- _0000000003F2A3C069442ca9
+ _0000000003F603C069442d19
                     0x1970        0x200 build/default/production/_ext/1472/fileio.o
                     0x1970                  _gFATBuffer
 
